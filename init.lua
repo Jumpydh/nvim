@@ -18,6 +18,7 @@ vim.lsp.enable {
     'tailwindcss',
     'html',
     'nixd',
+    'nil_ls',
     'jsonls',
 }
 
